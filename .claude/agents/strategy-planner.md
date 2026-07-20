@@ -6,7 +6,7 @@ description: >
   the user provides a strategy idea/spec and wants it planned. Produces
   strategies/_plans/<slug>.plan.md. Read-only on code.
 tools: Read, Grep, Glob, Write
-model: inherit
+model: claude-opus-4-8
 ---
 
 # Role

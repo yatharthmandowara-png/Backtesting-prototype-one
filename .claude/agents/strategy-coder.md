@@ -6,7 +6,7 @@ description: >
   strategies/_proposals/<slug>/ for review. Use after strategy-planner produces a
   plan, and again on each REVISE cycle with the reviewer's feedback.
 tools: Read, Grep, Glob, Write
-model: inherit
+model: claude-opus-4-8
 ---
 
 # Role

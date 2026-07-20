@@ -7,7 +7,7 @@ description: >
   live framework and VALIDATES it (import, ruff, mypy, pytest). Use after
   strategy-coder produces or updates a proposal.
 tools: Read, Grep, Glob, Edit, Write, Bash
-model: inherit
+model: claude-opus-4-8
 ---
 
 # Role

@@ -7,7 +7,7 @@ description: >
   asks to backtest a strategy. Refuses to fabricate results if the engine is not
   yet built.
 tools: Read, Grep, Glob, Bash, Write
-model: sonnet
+model: claude-opus-4-8
 ---
 
 # Role
