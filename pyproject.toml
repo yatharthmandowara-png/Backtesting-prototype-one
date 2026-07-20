@@ -1,0 +1,90 @@
+# ===========================================================================
+# Trading Backtest Prototype 01
+# Professional algorithmic-trading backtesting engine (backtesting only).
+# ===========================================================================
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-backtest-prototype-01"
+version = "0.1.0"
+description = "Professional algorithmic-trading backtesting engine (backtesting only)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [{ name = "Yatharth Mandowara" }]
+keywords = ["backtesting", "quant", "trading", "nse", "mcx"]
+
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "plotly>=5.22",
+    "scipy>=1.13",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "pyyaml>=6.0",
+    "loguru>=0.7",
+    "rich>=13.7",
+    "tqdm>=4.66",
+    "ta>=0.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-cov>=5.0",
+    "black>=24.4",
+    "ruff>=0.4",
+    "mypy>=1.10",
+    "pandas-stubs>=2.2",
+    "types-PyYAML>=6.0",
+]
+
+# ---------------------------------------------------------------------------
+# Packaging: flat layout matching the CLAUDE.md folder specification.
+# ---------------------------------------------------------------------------
+[tool.setuptools]
+packages = [
+    "config",
+    "core",
+    "utils",
+    "indicators",
+    "strategies",
+    "engine",
+    "broker",
+    "analytics",
+    "reports",
+]
+
+# ---------------------------------------------------------------------------
+# Tooling configuration
+# ---------------------------------------------------------------------------
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "D"]
+ignore = ["D203", "D213"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_ignores = true
+warn_return_any = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

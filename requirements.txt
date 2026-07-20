@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------------------
+# Trading Backtest Prototype 01 — runtime dependencies
+# Pinned with lower bounds; upgrade deliberately. See pyproject.toml for the
+# authoritative dependency declaration.
+# ---------------------------------------------------------------------------
+
+# Data & numerics
+pandas>=2.2
+numpy>=1.26
+
+# Visualization
+matplotlib>=3.8
+plotly>=5.22
+
+# Scientific computing
+scipy>=1.13
+
+# Configuration & validation
+pydantic>=2.7
+pydantic-settings>=2.3
+pyyaml>=6.0
+
+# Logging & CLI output
+loguru>=0.7
+rich>=13.7
+tqdm>=4.66
+
+# Technical indicators (used only where hand-rolling is not warranted)
+ta>=0.11
