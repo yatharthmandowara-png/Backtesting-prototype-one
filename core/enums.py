@@ -61,6 +61,40 @@ class InstrumentType(StrEnum):
     PUT_OPTION = "PE"
 
 
+class TradeDirection(StrEnum):
+    """Side of a directional position.
+
+    Attributes:
+        LONG: Position profits when the underlying rises.
+        SHORT: Position profits when the underlying falls.
+    """
+
+    LONG = "LONG"
+    SHORT = "SHORT"
+
+
+class SignalAction(StrEnum):
+    """Instruction a strategy emits for a single bar.
+
+    A strategy describes *intent* only; the execution layer decides whether and
+    at what price the intent is filled. ``ENTER_*`` rows therefore carry a
+    trigger/stop/target level rather than an assumed fill price.
+
+    Attributes:
+        NONE: No action on this bar.
+        ENTER_LONG: Open a long-biased position when the trigger level breaks.
+        ENTER_SHORT: Open a short-biased position when the trigger level breaks.
+        EXIT_LONG: Close an open long position.
+        EXIT_SHORT: Close an open short position.
+    """
+
+    NONE = "NONE"
+    ENTER_LONG = "ENTER_LONG"
+    ENTER_SHORT = "ENTER_SHORT"
+    EXIT_LONG = "EXIT_LONG"
+    EXIT_SHORT = "EXIT_SHORT"
+
+
 class CandleInterval(StrEnum):
     """Candle (bar) timeframe.
 
