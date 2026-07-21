@@ -51,6 +51,8 @@ packages = [
     "config",
     "core",
     "utils",
+    "market_data",
+    "market_data.sources",
     "indicators",
     "strategies",
     "engine",
@@ -79,6 +81,10 @@ ignore = ["D203", "D213"]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+# Tests are self-documenting via descriptive names; docstrings add only noise.
+"tests/**" = ["D"]
 
 [tool.mypy]
 python_version = "3.11"

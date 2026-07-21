@@ -62,6 +62,9 @@ logs/*
 results/*
 !**/.gitkeep
 
+# Generated dashboard payload (rebuild: python scripts/generate_sample_results.py)
+frontend/data/*.json
+
 # ---------------------------------------------------------------------------
 # Notebooks
 # ---------------------------------------------------------------------------
