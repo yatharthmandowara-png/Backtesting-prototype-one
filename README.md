@@ -11,9 +11,14 @@ strategies on historical market data.
 
 ## Status
 
-**Milestone 1 — Project Setup:** in progress (Step 1.1 — scaffold complete).
+- **Milestone 1 — Project Setup:** scaffold, layered config system, and loguru
+  logging in place.
+- **Milestone 2 — Market Data:** file loader (CSV/Parquet), deterministic
+  cleaner, OHLCV validation, and a Groww historical-data source adapter
+  (offline-testable; credentials required only for live fetches).
 
-See [`CLAUDE.md`](CLAUDE.md) for the full architecture, standards, and milestone plan.
+See [`01_CLAUDE.md`](01_CLAUDE.md) for the full architecture, standards, and
+milestone plan, and [`02_CLAUDE.md`](02_CLAUDE.md) for the Groww API reference.
 
 ---
 
@@ -49,6 +54,7 @@ Trading_Backtest_Prototype_01/
 ├── config/       # Settings loading, validation, paths
 ├── core/         # Shared constants, enums, domain primitives
 ├── utils/        # Logging, paths, timing, reusable helpers
+├── market_data/  # OHLCV schema, file loader, cleaner, validation, sources/
 ├── indicators/   # Pure indicator calculations (no signal logic)
 ├── strategies/   # Self-contained trading logic (signals only)
 ├── engine/       # Risk engine, trade simulator, position manager

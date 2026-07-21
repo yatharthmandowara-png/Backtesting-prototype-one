@@ -62,6 +62,13 @@ logs/*
 results/*
 !**/.gitkeep
 
+# Generated dashboard payload (rebuild: python scripts/generate_sample_results.py)
+frontend/data/*.json
+
+# Strategy pipeline staging area (reviewer installs the approved copy into
+# strategies/ and tests/; the proposal is scratch). Plans are kept.
+strategies/_proposals/
+
 # ---------------------------------------------------------------------------
 # Notebooks
 # ---------------------------------------------------------------------------

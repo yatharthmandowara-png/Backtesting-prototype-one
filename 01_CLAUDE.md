@@ -728,7 +728,7 @@ Logging
 
 Utilities
 
-Status: Pending
+Status: In progress — layered config system and loguru logging done; utilities ongoing.
 
 ---
 
@@ -742,7 +742,7 @@ Validation
 
 Cleaning
 
-Status: Pending
+Status: In progress — `market_data` package: canonical OHLCV schema, CSV/Parquet loader, deterministic cleaner, validation, and a Groww historical-data source adapter (offline-tested). More sources and fixtures to follow.
 
 ---
 
